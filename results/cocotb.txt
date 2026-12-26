@@ -1,0 +1,4 @@
+** test_trading_top.boundaries      PASS        1505.00           0.00     317943.33  **
+** test_trading_top.random_orders   PASS       90005.00           0.26     347357.34  **
+** TESTS=2 PASS=2 FAIL=0 SKIP=0                91510.00           0.26     345769.53  **
+cocotb: 2 passed, 0 failed

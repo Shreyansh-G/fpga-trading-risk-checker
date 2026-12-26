@@ -1,0 +1,97 @@
+=== order_validator (rtl)
+PASS  normal order
+PASS  quantity 0
+PASS  quantity 1
+PASS  quantity at limit
+PASS  quantity over
+PASS  largest quantity
+PASS  price 0
+PASS  price 1
+PASS  price at limit
+PASS  price over
+PASS  largest price
+PASS  both bad
+order_validator: 12 passed, 0 failed
+testbench/tb_order_validator.sv:30: $finish called at 12000 (1ps)
+=== position_tracker (rtl)
+PASS  starts at 0
+PASS  no update without enable
+PASS  buy 100
+PASS  buy 100 again
+PASS  buy 51 is over
+PASS  buy 50 reaches limit
+PASS  buy 1 is over
+PASS  sell 200
+PASS  sell through zero
+PASS  sell to short limit
+PASS  sell 1 is over
+PASS  sell 255, no overflow
+PASS  reset clears position
+position_tracker: 13 passed, 0 failed
+testbench/tb_position_tracker.sv:39: $finish called at 150000 (1ps)
+=== risk_controller (rtl)
+PASS  idle after reset
+PASS  good order: IDLE takes it
+PASS  good order: CHECK decides
+PASS  good order: DONE result
+PASS  good order: back to IDLE
+PASS  kill switch: IDLE takes it
+PASS  kill switch: CHECK decides
+PASS  kill switch: DONE result
+PASS  kill switch: back to IDLE
+PASS  quantity 0: IDLE takes it
+PASS  quantity 0: CHECK decides
+PASS  quantity 0: DONE result
+PASS  quantity 0: back to IDLE
+PASS  quantity high: IDLE takes it
+PASS  quantity high: CHECK decides
+PASS  quantity high: DONE result
+PASS  quantity high: back to IDLE
+PASS  price: IDLE takes it
+PASS  price: CHECK decides
+PASS  price: DONE result
+PASS  price: back to IDLE
+PASS  position: IDLE takes it
+PASS  position: CHECK decides
+PASS  position: DONE result
+PASS  position: back to IDLE
+PASS  all bad, kill wins: IDLE takes it
+PASS  all bad, kill wins: CHECK decides
+PASS  all bad, kill wins: DONE result
+PASS  all bad, kill wins: back to IDLE
+PASS  price before position: IDLE takes it
+PASS  price before position: CHECK decides
+PASS  price before position: DONE result
+PASS  price before position: back to IDLE
+risk_controller: 33 passed, 0 failed
+testbench/tb_risk_controller.sv:44: $finish called at 270000 (1ps)
+=== trading_top (rtl)
+VCD info: dumpfile simulation/trading_top.vcd opened for output.
+PASS  reset: position is 0 and ready
+PASS  valid buy 60
+PASS  valid sell 20
+PASS  quantity 101 rejected
+PASS  price 1001 rejected
+PASS  price 0 rejected
+PASS  quantity 0 rejected
+PASS  boundary: quantity 100
+PASS  boundary: price 1000
+PASS  boundary: position to +250
+PASS  position +251 rejected
+PASS  kill switch blocks a sell
+PASS  trading resumes after kill
+PASS  consecutive sell 1
+PASS  consecutive sell 2
+PASS  consecutive sell 3
+PASS  consecutive sell 4
+PASS  boundary: position to -250
+PASS  position -251 rejected
+PASS  reset drops an order in progress
+PASS  valid buy after reset
+directed tests: 21 passed, 0 failed
+random orders: 2000 sent
+results seen: accepted 1348, kill 103, qty zero 14, qty high 245, price 151, position 158
+latency, order taken to result: min 2, max 2 clock cycles
+trading_top: 2021 passed, 0 failed
+testbench/tb_trading_top.sv:115: $finish called at 60600000 (1ps)
+ALL PASSED

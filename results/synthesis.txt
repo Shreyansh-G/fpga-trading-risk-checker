@@ -1,0 +1,18 @@
+
+6. Printing statistics.
+
+=== trading_top ===
+
+   Number of wires:                 77
+   Number of wire bits:            370
+   Number of public wires:          77
+   Number of public wire bits:     370
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                198
+     SB_CARRY                       62
+     SB_DFF                          3
+     SB_DFFESR                      38
+     SB_LUT4                        95
+

@@ -1,0 +1,5 @@
+simulation/*.vvp
+simulation/*.vcd
+simulation/build/
+simulation/cocotb_build/
+__pycache__/

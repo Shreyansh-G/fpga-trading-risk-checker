@@ -1,0 +1,6 @@
+nextpnr estimates for iCE40 HX8K, ct256, target 60 MHz. Not measured on a board.
+seed 1: 68.93 MHz (PASS at 60.00 MHz)
+seed 2: 67.88 MHz (PASS at 60.00 MHz)
+seed 3: 75.09 MHz (PASS at 60.00 MHz)
+seed 4: 65.16 MHz (PASS at 60.00 MHz)
+seed 5: 75.44 MHz (PASS at 60.00 MHz)

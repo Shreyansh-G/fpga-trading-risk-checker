@@ -1,0 +1,5 @@
+Same testbench, run on the synthesised netlist:
+directed tests: 21 passed, 0 failed
+random orders: 2000 sent
+latency, order taken to result: min 2, max 2 clock cycles
+trading_top: 2021 passed, 0 failed
